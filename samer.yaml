@@ -46,6 +46,10 @@ payload:
 - IP-CIDR,157.148.80.66/32
 - IP-CIDR,112.65.219.103/32
 
+#首玺微信连不上
+- IP-CIDR,124.156.190.237/32
+- IP-CIDR,129.226.107.29/32
+
 #接口api(dns嗅探也需要)
 #- DOMAIN-SUFFIX,samercheers.com
 #- IP-CIDR,43.161.0.0/16,no-resolve
