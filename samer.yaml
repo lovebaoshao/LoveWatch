@@ -49,6 +49,7 @@ payload:
 #首玺微信连不上
 - IP-CIDR,124.156.190.237/32
 - IP-CIDR,129.226.107.29/32
+- DOMAIN,res.wxqcloud.qq.com.cn
 
 #接口api(dns嗅探也需要)
 #- DOMAIN-SUFFIX,samercheers.com
