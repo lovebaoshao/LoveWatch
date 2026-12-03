@@ -66,6 +66,8 @@ payload:
 - DOMAIN-SUFFIX,todoucloud.com
 #灵渠ai豆包生图
 - DOMAIN-SUFFIX,volces.com
+#灵渠ai生图
+- DOMAIN-SUFFIX,myqcloud.com
 #酷鸟云
 - DOMAIN-SUFFIX,kuniaovps.com
 - DOMAIN-SUFFIX,ziniao.com
