@@ -64,6 +64,8 @@ payload:
 - DOMAIN-SUFFIX,tencent.com
 #灵渠ai
 - DOMAIN-SUFFIX,todoucloud.com
+#灵渠ai豆包生图
+- DOMAIN-SUFFIX,volces.com
 #酷鸟云
 - DOMAIN-SUFFIX,kuniaovps.com
 - DOMAIN-SUFFIX,ziniao.com
