@@ -73,6 +73,8 @@ payload:
 - DOMAIN-SUFFIX,ziniao.com
 #夸克
 - DOMAIN-SUFFIX,quark.cn
+#svga
+- DOMAIN-SUFFIX,svga.dev
 
 
 
