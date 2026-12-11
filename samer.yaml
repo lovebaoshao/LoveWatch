@@ -83,6 +83,8 @@ payload:
 #svga
 - DOMAIN-SUFFIX,17ae.com
 - DOMAIN-SUFFIX,svga.dev
+#pag
+- DOMAIN-SUFFIX,pag.io
 
 
 
