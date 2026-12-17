@@ -85,6 +85,8 @@ payload:
 - DOMAIN-SUFFIX,svga.dev
 #pag
 - DOMAIN-SUFFIX,pag.io
+#deepseek
+- DOMAIN-SUFFIX,deepseek.com
 
 
 
