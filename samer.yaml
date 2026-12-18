@@ -87,6 +87,8 @@ payload:
 - DOMAIN-SUFFIX,pag.io
 #deepseek
 - DOMAIN-SUFFIX,deepseek.com
+#火山
+- DOMAIN-SUFFIX,volcengine.com
 
 
 
